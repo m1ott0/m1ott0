@@ -1,4 +1,4 @@
-# Hi, I'm Felipe!
+# Hi, I'm Miotto!
 
 Full Stack JavaScript student | The Odin Project
 
