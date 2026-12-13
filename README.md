@@ -44,25 +44,3 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
   </a>
 </p>
 
-
-## 📊 GitHub Statistics
-
-### Most Used Languages
-
-<p align="start">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=m1ott0&show_icons=true&locale=en&layout=compact" alt="Most Used Languages"/>
-</p>
-
-### GitHub Stats
-
-<p align="start">
-  <img src="https://github-readme-stats.vercel.app/api?username=m1ott0&show_icons=true&locale=en" alt="GitHub Stats"/>
-</p>
-
-### Contribution Streak
-
-<p align="start">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=m1ott0&" alt="Contribution Streak"/>
-</p>
-
-
