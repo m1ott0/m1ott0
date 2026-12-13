@@ -31,7 +31,9 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40" alt="Linux" />      
 </p>
+
 
 
 ## Socials
@@ -64,10 +66,3 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
 </p>
 
 
-## ☕ Support Me
-
-<p align="left">
-  <a href="https://www.buymeacoffee.com/miotto">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee"/>
-  </a>
-</p>
