@@ -21,7 +21,7 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
 - 🚀 Long-term goal: create useful digital products and explore AI Engineering.
 
 
-## Technologies
+### Technologies
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5"/>
@@ -31,16 +31,15 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40" alt="Linux" />      
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40" alt="Linux"/>
 </p>
 
 
-
-## Socials
+### Connect with Me
 
 <p align="left">
   <a href="https://github.com/m1ott0">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
-
