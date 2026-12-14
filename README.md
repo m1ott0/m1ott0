@@ -16,7 +16,7 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
 - ♟️ Interested in chess and strategic thinking.
 - 💪 Enjoy going to the gym and working on personal development.
 - 🧠 Interested in problem-solving, software engineering, and understanding how technology works.
-- 🚀 Long-term goal: create useful digital products and explore AI Engineering.
+- 🚀 Long-term goal: create useful and unique digital products.
 
 ## 🛠️ Technologies
 
