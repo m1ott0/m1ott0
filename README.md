@@ -8,7 +8,6 @@ I enjoy understanding how things work, solving problems, and turning ideas into 
 
 I'm currently working toward becoming a Full Stack JavaScript Developer, with a long-term goal of exploring AI Engineering.
 
-
 ## 🧑‍💻 About Me
 
 - 🌱 Currently learning Full Stack JavaScript through [The Odin Project](https://www.theodinproject.com/).
@@ -19,8 +18,7 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
 - 🧠 Interested in problem-solving, software engineering, and understanding how technology works.
 - 🚀 Long-term goal: create useful digital products and explore AI Engineering.
 
-
-### Technologies
+## 🛠️ Technologies
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5"/>
