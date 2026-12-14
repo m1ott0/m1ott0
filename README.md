@@ -12,7 +12,6 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
 ## 🧑‍💻 About Me
 
 - 🌱 Currently learning Full Stack JavaScript through [The Odin Project](https://www.theodinproject.com/).
-- 🎯 Working toward becoming a Full Stack Developer.
 - 🏗️ Enjoy building projects and learning through experimentation.
 - 🎨 Interested in UI design, visual identity, and thoughtful user experiences.
 - ♟️ Interested in chess and strategic thinking.
@@ -35,11 +34,3 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40" alt="Linux"/>
 </p>
 
-
-### Connect with Me
-
-<p align="left">
-  <a href="https://github.com/m1ott0">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
