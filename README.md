@@ -10,10 +10,10 @@ I'm currently working toward becoming a Full Stack JavaScript Developer, with a 
 
 ## 🧑‍💻 About Me
 
-- 🌱 Currently learning Full Stack JavaScript through [The Odin Project](https://www.theodinproject.com/).
+- 🌱 Currently learning Full Stack JavaScript through The Odin Project.
 - 🏗️ Enjoy building projects and learning through experimentation.
-- 🎨 Interested in UI design, visual identity, and thoughtful user experiences.
-- ♟️ Interested in chess and strategic thinking.
+- 📚 Passionate about reading, learning, and exploring new ideas.
+- 🎵 Enjoy listening to music and discovering different sounds and artists.
 - 💪 Enjoy going to the gym and working on personal development.
 - 🧠 Interested in problem-solving, software engineering, and understanding how technology works.
 - 🚀 Long-term goal: create useful and unique digital products.
